@@ -1,4 +1,4 @@
-🩺 Disease Prediction from Medical Data
+**🩺 Disease Prediction from Medical Data**
 A machine-learning-based disease prediction project developed in Python to classify breast-cancer diagnostic records into Malignant or Benign categories using medical data.
 
 This project demonstrates a supervised machine-learning workflow using multiple classification algorithms and is intended for educational purposes.
